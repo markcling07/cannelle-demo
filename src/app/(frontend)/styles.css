@@ -1955,6 +1955,51 @@ select.input {
   overflow: hidden;
 }
 
+/* --- quick-quote: inline form on product pages ---- */
+
+.quick-quote-section {
+  margin-top: 48px;
+  padding-top: 48px;
+  border-top: 1px solid var(--line);
+}
+
+.quick-quote {
+  padding: 24px;
+  border-radius: 18px;
+  background: var(--cream);
+  max-width: 640px;
+}
+
+.quick-quote__title {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.quick-quote__product {
+  margin: 0 0 20px;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.quick-quote__done {
+  padding: 28px;
+  border-radius: 14px;
+  background: var(--green-100);
+  color: var(--green-900);
+}
+
+.quick-quote__done p {
+  margin: 0;
+}
+
+.quick-quote__done p + p {
+  margin-top: 8px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* --------------------------------------------------- */
+
 .office + .office {
   margin-top: 28px;
   padding-top: 28px;

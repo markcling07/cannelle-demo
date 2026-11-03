@@ -5,6 +5,7 @@ import { RichText } from '@payloadcms/richtext-lexical/react'
 
 import type { Category, Company } from '@/payload-types'
 import { ProductGallery, type GalleryImage } from '@/components/ProductGallery'
+import { QuickQuoteForm } from '@/components/QuickQuoteForm'
 import { findBySlug, redirectToTranslation } from '@/lib/content'
 import { asMedia, buildSrcSet, bestUrl } from '@/lib/media'
 import { isLocale, t, type Locale } from '@/lib/locale'
@@ -155,6 +156,10 @@ export default async function ProductPage({ params }: PageParams) {
           ) : null}
         </div>
       </article>
+
+      <section className="quick-quote-section">
+        <QuickQuoteForm locale={locale} productId={product.id} productTitle={product.title} />
+      </section>
     </div>
   )
 }

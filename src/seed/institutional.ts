@@ -556,6 +556,67 @@ export const news: NewsSeed[] = [
       ],
     },
   },
+
+  {
+    slug: 'distillation-ylang-nosy-be',
+    cover: 'journal-trois-facons',
+    coverAlt: { fr: 'Fleurs d’ylang-ylang fraîchement récoltées', en: 'Freshly harvested ylang-ylang flowers' },
+    daysAgo: 55,
+    fr: {
+      title: 'Distillation de l’ylang-ylang à Nosy Be : de la fleur au flacon',
+      excerpt:
+        'MFC supervise chaque étape, de la cueillette avant l’aube à la distillation fractionnée, pour garantir la qualité « extra » de son huile essentielle.',
+      body: [
+        'Actualité fictive, présentée pour la démonstration.',
+        'À Nosy Be, les fleurs d’ylang-ylang sont cueillies avant le lever du soleil, quand leur teneur en composés aromatiques est la plus concentrée. Elles sont ensuite transportées en moins d’une heure vers l’alambic.',
+        'La distillation à la vapeur d’eau dure entre douze et vingt heures. Elle est fractionnée : la première fraction, dite « extra », recueille les molécules les plus légères et les plus florales. C’est cette fraction que recherche la parfumerie haut de gamme.',
+        'L’équipe qualité de MFC prélève un échantillon de chaque lot pour analyse. Les fiches techniques — profil olfactif, densité, indice de réfraction — accompagnent chaque expédition vers EAC en France.',
+        'Ce suivi rigoureux permet au Groupe de proposer une huile essentielle traçable, du champ au client professionnel.',
+      ],
+    },
+    en: {
+      title: 'Ylang-ylang distillation in Nosy Be: from flower to bottle',
+      excerpt:
+        'MFC oversees every step, from pre-dawn picking to fractional distillation, to guarantee the “extra” grade of its essential oil.',
+      body: [
+        'Fictional news item, shown for the demonstration.',
+        'On Nosy Be, ylang-ylang flowers are picked before sunrise, when their concentration of aromatic compounds is at its peak. They are then transported to the still in under an hour.',
+        'Steam distillation takes between twelve and twenty hours. It is fractional: the first fraction, known as “extra”, captures the lightest and most floral molecules. This is the fraction that high-end perfumery looks for.',
+        'MFC’s quality team takes a sample from every lot for analysis. The technical sheets — olfactory profile, density, refractive index — accompany each shipment to EAC in France.',
+        'This careful tracking allows the Group to offer a fully traceable essential oil, from the field to the professional buyer.',
+      ],
+    },
+  },
+  {
+    slug: 'epices-europe-eac',
+    cover: 'journal-chocolat-chaud',
+    coverAlt: { fr: 'Épices et cacao prêts à l’expédition', en: 'Spices and cocoa ready for shipment' },
+    daysAgo: 68,
+    fr: {
+      title: 'De Madagascar à l’Europe : comment EAC distribue les épices du Groupe',
+      excerpt:
+        'Vanille, girofle, poivre, cacao — EAC réceptionne, contrôle et distribue les produits de MFC aux professionnels européens.',
+      body: [
+        'Actualité fictive, présentée pour la démonstration.',
+        'Lorsqu’un lot de vanille, de girofle ou de cacao quitte Madagascar, il est accompagné de sa documentation : certificat d’origine, fiche technique, résultats d’analyse.',
+        'À son arrivée en France, l’équipe d’EAC vérifie la conformité du lot : poids, humidité, aspect visuel. Chaque produit est stocké dans des conditions adaptées — la vanille au sec et à l’abri de la lumière, les huiles essentielles en flacons ambrés à température stable.',
+        'EAC gère ensuite les échantillons, les devis et la logistique pour les acheteurs professionnels en Europe : importateurs, épiceries fines, chocolatiers, laboratoires cosmétiques.',
+        'L’objectif est simple : que le professionnel reçoive un produit dont il connaît l’origine exacte, la préparation et les caractéristiques techniques, avec un interlocuteur en France.',
+      ],
+    },
+    en: {
+      title: 'From Madagascar to Europe: how EAC distributes the Group’s spices',
+      excerpt:
+        'Vanilla, cloves, pepper, cocoa — EAC receives, inspects and distributes MFC’s products to European professionals.',
+      body: [
+        'Fictional news item, shown for the demonstration.',
+        'When a lot of vanilla, cloves or cocoa leaves Madagascar, it comes with full documentation: certificate of origin, technical sheet, analysis results.',
+        'On arrival in France, EAC’s team checks the lot for compliance: weight, moisture, visual appearance. Each product is stored in the right conditions — vanilla kept dry and away from light, essential oils in amber bottles at a stable temperature.',
+        'EAC then handles samples, quotations and logistics for professional buyers across Europe: importers, fine grocers, chocolatiers, cosmetics laboratories.',
+        'The goal is straightforward: the professional buyer receives a product whose exact origin, preparation and technical characteristics are known, with a contact in France.',
+      ],
+    },
+  },
 ]
 
 // --- page texts -------------------------------------------------------------------
