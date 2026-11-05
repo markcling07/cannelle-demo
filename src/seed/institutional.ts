@@ -650,6 +650,41 @@ export const news: NewsSeed[] = [
       ],
     },
   },
+
+  {
+    slug: 'nosy-be-ile-aux-parfums',
+    cover: 'nosy-be-island',
+    coverAlt: { fr: 'Vue panoramique de Nosy Iranja près de Nosy Be, Madagascar', en: 'Panoramic view of Nosy Iranja near Nosy Be, Madagascar' },
+    daysAgo: 95,
+    fr: {
+      title: 'Nosy Be, l’île aux parfums : berceau de l’ylang-ylang de MFC',
+      excerpt:
+        'Située au nord-ouest de Madagascar, Nosy Be est le point de départ de toute l’activité du Groupe. C’est là que MFC produit l’huile essentielle d’ylang-ylang, matière première destinée à la parfumerie et à la cosmétique professionnelle.',
+      body: [
+        'Actualité fictive, présentée pour la démonstration.',
+        'Nosy Be est une île tropicale et touristique située au large de la côte nord-ouest de Madagascar. Elle est traditionnellement surnommée \u00ab\u00a0l’île aux parfums\u00a0\u00bb, principalement en raison de ses plantations d’ylang-ylang et d’autres plantes aromatiques.',
+        'Lorsque les ylang-ylang sont en fleurs, leurs pétales jaunes libèrent un parfum puissant, doux et exotique. Dans les zones où poussent de nombreux arbres, leur fragrance se répand dans l’air ambiant. Ce parfum naturel fait partie de l’identité, de l’histoire et de la réputation de Nosy Be.',
+        'Depuis des générations, les producteurs locaux récoltent les fleurs fraîches, souvent tôt le matin, et les distillent pour obtenir l’huile essentielle d’ylang-ylang. Le procédé repose sur la distillation à la vapeur d’eau : les fleurs sont placées dans un alambic, traversées par la vapeur qui entraîne les composés aromatiques. La vapeur est ensuite refroidie et condensée, permettant à l’huile essentielle de se séparer de l’eau florale.',
+        'Différentes fractions sont collectées au cours de la distillation \u2014 Extra, Première, Deuxième et Troisième \u2014 chacune possédant un profil olfactif et des usages différents selon la durée de distillation et les exigences de l’acheteur.',
+        'MFC ne fabrique pas de parfum fini. Sa vocation est d’approvisionner, contrôler, conditionner et commercialiser l’huile essentielle d’ylang-ylang naturelle en tant que matière première. Au-delà de l’ylang-ylang, MFC fournit également de la vanille, du girofle et du cacao, destinés aux industries alimentaires et aromatiques.',
+        'EAC, basée en France, assure la promotion et la distribution internationale de ces produits. Ensemble, les deux sociétés du Groupe couvrent toute la chaîne : de la récolte à Madagascar à la livraison chez le client professionnel en Europe.',
+      ],
+    },
+    en: {
+      title: 'Nosy Be, the Perfume Island: birthplace of MFC’s ylang-ylang',
+      excerpt:
+        'Located off the north-west coast of Madagascar, Nosy Be is the starting point of the Group’s entire activity. It is here that MFC produces the ylang-ylang essential oil intended for the professional perfumery and cosmetics industries.',
+      body: [
+        'Fictional news item, shown for the demonstration.',
+        'Nosy Be is a beautiful tropical and tourist island located off the north-west coast of Madagascar. It is traditionally known as \u201CThe Perfume Island,\u201D mainly because of its ylang-ylang plantations and other aromatic plants.',
+        'When the ylang-ylang trees are in bloom, their yellow flowers release a powerful, sweet and exotic fragrance. In areas where many trees grow, their scent can spread through the surrounding air. This natural perfume has become part of the identity, history and reputation of Nosy Be.',
+        'For generations, local producers have harvested the fresh flowers, often early in the day, and distilled them to obtain ylang-ylang essential oil. The process relies on steam distillation: fresh flowers are placed inside a still and steam passes through them, carrying the aromatic compounds. The steam is then cooled and condensed, allowing the essential oil to separate from the floral water.',
+        'Different fractions may be collected during the distillation \u2014 Extra, First, Second and Third grades \u2014 each with different fragrance characteristics and uses depending on the distillation period and the buyer’s requirements.',
+        'MFC does not manufacture finished perfume. Its core role is to source, control, package and commercialise natural ylang-ylang essential oil as a raw material. Beyond ylang-ylang, MFC also supplies vanilla, cloves and cocoa, intended for the food and flavouring industries.',
+        'EAC, based in France, handles the international promotion and distribution of these products. Together, the Group’s two companies cover the entire chain: from harvest in Madagascar to delivery to the professional buyer in Europe.',
+      ],
+    },
+  },
 ]
 
 // --- page texts -------------------------------------------------------------------
