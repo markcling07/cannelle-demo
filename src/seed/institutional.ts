@@ -617,6 +617,39 @@ export const news: NewsSeed[] = [
       ],
     },
   },
+
+  {
+    slug: 'mfc-matieres-premieres-naturelles',
+    cover: 'journal-trois-facons',
+    coverAlt: { fr: 'Alambic traditionnel et fleurs d’ylang-ylang', en: 'Traditional still and ylang-ylang flowers' },
+    daysAgo: 82,
+    fr: {
+      title: 'MFC, fournisseur de matières premières naturelles de Madagascar',
+      excerpt:
+        'Madagascar Fragrances Company ne fabrique pas de parfum fini — elle fournit l’huile essentielle d’ylang-ylang et les épices qui alimentent les industries de la parfumerie, de la cosmétique et de l’agroalimentaire.',
+      body: [
+        'Actualité fictive, présentée pour la démonstration.',
+        'MFC a pour vocation première d’approvisionner le marché professionnel en matières premières naturelles originaires de Madagascar. L’huile essentielle d’ylang-ylang, produite par distillation à la vapeur sur l’île de Nosy Be, est destinée aux parfumeurs et aux laboratoires cosmétiques.',
+        'Le procédé est ancestral : les fleurs fraîches sont placées dans un alambic, traversées par la vapeur d’eau. La vapeur entraîne les composés aromatiques, puis elle est refroidie et condensée. L’huile essentielle se sépare alors de l’eau florale.',
+        'Plusieurs fractions sont collectées au cours de la distillation — Extra, Première, Deuxième et Troisième — chacune possédant un profil olfactif et des usages différents selon la durée de distillation et les exigences de l’acheteur.',
+        'Au-delà de l’ylang-ylang, MFC s’approvisionne en vanille, girofle et cacao, destinés aux industries alimentaires, aromatiques et aux professionnels du commerce équitable.',
+        'EAC, implantée en France, assure la promotion et la distribution internationale de ces produits. Ensemble, les deux sociétés du Groupe couvrent l’intégralité de la chaîne : de la récolte à Madagascar à la livraison chez le client professionnel en Europe.',
+      ],
+    },
+    en: {
+      title: 'MFC, a supplier of natural raw materials from Madagascar',
+      excerpt:
+        'Madagascar Fragrances Company does not manufacture finished perfume — it supplies the ylang-ylang essential oil and spices that feed the perfumery, cosmetics and food industries.',
+      body: [
+        'Fictional news item, shown for the demonstration.',
+        'MFC’s core mission is to supply the professional market with natural raw materials from Madagascar. Ylang-ylang essential oil, produced by steam distillation on the island of Nosy Be, is intended for perfumers and cosmetics laboratories.',
+        'The process is time-honoured: fresh flowers are placed inside a still and steam passes through them. The steam carries the aromatic compounds, which are then cooled and condensed. The essential oil separates from the floral water.',
+        'Several fractions are collected during distillation — Extra, First, Second and Third — each with a different olfactory profile and use, depending on the distillation period and the buyer’s requirements.',
+        'Beyond ylang-ylang, MFC sources vanilla, cloves and cocoa, intended for the food, flavouring and fair-trade industries.',
+        'EAC, based in France, handles the international promotion and distribution of these products. Together, the Group’s two companies cover the entire chain: from harvest in Madagascar to delivery to the professional buyer in Europe.',
+      ],
+    },
+  },
 ]
 
 // --- page texts -------------------------------------------------------------------
