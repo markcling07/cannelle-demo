@@ -38,6 +38,7 @@ const STRINGS = {
   footerGroup: { fr: 'Le Groupe', en: 'The Group' },
   footerActivities: { fr: 'Activités', en: 'What we do' },
   allRightsReserved: { fr: 'Tous droits réservés.', en: 'All rights reserved.' },
+  copyrightHolder: { fr: 'EURUSA AFRASIA CORPORATION (EAC), pour GROUPE JAOVAZAHA', en: '' },
   language: { fr: 'Langue', en: 'Language' },
 
   // --- shared ---------------------------------------------------------------

@@ -444,11 +444,18 @@ export const albums: AlbumSeed[] = [
 
 // --- news ---------------------------------------------------------------------------
 
+export type InlineImageSeed = {
+  afterParagraph: number
+  image: string
+  alt: Bilingual
+}
+
 export type NewsSeed = {
   slug: string
   cover: string
   coverAlt: Bilingual
   daysAgo: number
+  inlineImages?: InlineImageSeed[]
   fr: { title: string; excerpt: string; body: string[] }
   en: { title: string; excerpt: string; body: string[] }
 }
@@ -562,6 +569,10 @@ export const news: NewsSeed[] = [
     cover: 'journal-trois-facons',
     coverAlt: { fr: 'Fleurs d’ylang-ylang fraîchement récoltées', en: 'Freshly harvested ylang-ylang flowers' },
     daysAgo: 55,
+    inlineImages: [
+      { afterParagraph: 2, image: 'inline-fleurs-tropicales', alt: { fr: 'Fleurs tropicales jaunes fraîchement cueillies', en: 'Freshly picked yellow tropical flowers' } },
+      { afterParagraph: 6, image: 'inline-huile-essentielle', alt: { fr: 'Flacons d’huile essentielle ambre', en: 'Amber essential oil bottles' } },
+    ],
     fr: {
       title: 'Distillation de l’ylang-ylang à Nosy Be : de la fleur au flacon',
       excerpt:
@@ -572,6 +583,11 @@ export const news: NewsSeed[] = [
         'La distillation à la vapeur d’eau dure entre douze et vingt heures. Elle est fractionnée : la première fraction, dite « extra », recueille les molécules les plus légères et les plus florales. C’est cette fraction que recherche la parfumerie haut de gamme.',
         'L’équipe qualité de MFC prélève un échantillon de chaque lot pour analyse. Les fiches techniques — profil olfactif, densité, indice de réfraction — accompagnent chaque expédition vers EAC en France.',
         'Ce suivi rigoureux permet au Groupe de proposer une huile essentielle traçable, du champ au client professionnel.',
+        'L’alambic utilisé à Nosy Be est un équipement traditionnel en cuivre ou en inox, alimenté par un foyer à bois ou à gaz. Le distillateur, souvent formé par transmission familiale, surveille la température et le débit de vapeur tout au long du processus. Son expérience est déterminante : une chauffe trop forte brûle les fleurs, une chauffe trop faible laisse échapper les molécules les plus délicates.',
+        'Outre l’huile essentielle, la distillation produit de l’eau florale, aussi appelée hydrolat d’ylang-ylang. Cet hydrolat contient une faible concentration de composés aromatiques et peut être utilisé en cosmétique naturelle — lotions toniques, brumes corporelles — ou comme ingrédient d’appoint pour des formulations légères.',
+        'La fraction « extra », récoltée durant les premières heures de distillation, est la plus prisée en parfumerie fine. Les fractions suivantes — Première, Deuxième et Troisième — trouvent leurs débouchés dans les savons, détergents parfumés et produits d’hygiène corporelle, où un profil olfactif plus lourd est acceptable.',
+        'MFC veille à ce que chaque lot soit accompagné d’un certificat d’origine, d’un chromatogramme et d’une fiche de sécurité (FDS). Ces documents garantissent la conformité aux réglementations européennes, notamment le règlement REACH et les normes IFRA qui encadrent l’utilisation des matières premières dans la parfumerie.',
+        'Pour les producteurs locaux, la distillation de l’ylang-ylang représente une source de revenus stable durant la saison de floraison, qui s’étend généralement de novembre à juin. MFC collabore directement avec ces cueilleurs et distillateurs, contribuant ainsi à maintenir un savoir-faire artisanal tout en assurant un niveau de qualité constant.',
       ],
     },
     en: {
@@ -584,6 +600,11 @@ export const news: NewsSeed[] = [
         'Steam distillation takes between twelve and twenty hours. It is fractional: the first fraction, known as “extra”, captures the lightest and most floral molecules. This is the fraction that high-end perfumery looks for.',
         'MFC’s quality team takes a sample from every lot for analysis. The technical sheets — olfactory profile, density, refractive index — accompany each shipment to EAC in France.',
         'This careful tracking allows the Group to offer a fully traceable essential oil, from the field to the professional buyer.',
+        'The still used on Nosy Be is a traditional piece of equipment, made of copper or stainless steel, heated by a wood or gas fire. The distiller, often trained through family knowledge passed down over generations, monitors the temperature and the steam flow throughout the process. Experience is decisive: too much heat scorches the flowers, while too little lets the most delicate molecules escape.',
+        'Besides essential oil, the distillation also produces floral water, known as ylang-ylang hydrolat. This hydrolat contains a low concentration of aromatic compounds and can be used in natural cosmetics — toning lotions, body mists — or as a supporting ingredient in light formulations.',
+        'The \u201Cextra\u201D fraction, collected during the first hours of distillation, is the most prized in fine perfumery. The subsequent fractions — First, Second and Third — find their markets in soaps, scented detergents and personal-care products, where a heavier olfactory profile is acceptable.',
+        'MFC ensures that every lot is accompanied by a certificate of origin, a chromatogram and a safety data sheet (SDS). These documents guarantee compliance with European regulations, in particular the REACH regulation and the IFRA standards that govern the use of raw materials in perfumery.',
+        'For local producers, ylang-ylang distillation provides a stable source of income during the flowering season, which generally runs from November to June. MFC works directly with these pickers and distillers, helping to preserve artisanal know-how while maintaining a consistent level of quality.',
       ],
     },
   },
@@ -656,6 +677,10 @@ export const news: NewsSeed[] = [
     cover: 'nosy-be-island',
     coverAlt: { fr: 'Vue panoramique de Nosy Iranja près de Nosy Be, Madagascar', en: 'Panoramic view of Nosy Iranja near Nosy Be, Madagascar' },
     daysAgo: 95,
+    inlineImages: [
+      { afterParagraph: 3, image: 'inline-jardin-tropical', alt: { fr: 'Plage tropicale de Nosy Be, Madagascar', en: 'Tropical beach of Nosy Be, Madagascar' } },
+      { afterParagraph: 9, image: 'inline-epices', alt: { fr: 'Épices variées de Madagascar', en: 'Assorted spices from Madagascar' } },
+    ],
     fr: {
       title: 'Nosy Be, l’île aux parfums : berceau de l’ylang-ylang de MFC',
       excerpt:
@@ -668,6 +693,10 @@ export const news: NewsSeed[] = [
         'Différentes fractions sont collectées au cours de la distillation \u2014 Extra, Première, Deuxième et Troisième \u2014 chacune possédant un profil olfactif et des usages différents selon la durée de distillation et les exigences de l’acheteur.',
         'MFC ne fabrique pas de parfum fini. Sa vocation est d’approvisionner, contrôler, conditionner et commercialiser l’huile essentielle d’ylang-ylang naturelle en tant que matière première. Au-delà de l’ylang-ylang, MFC fournit également de la vanille, du girofle et du cacao, destinés aux industries alimentaires et aromatiques.',
         'EAC, basée en France, assure la promotion et la distribution internationale de ces produits. Ensemble, les deux sociétés du Groupe couvrent toute la chaîne : de la récolte à Madagascar à la livraison chez le client professionnel en Europe.',
+        'L’ylang-ylang (Cananga odorata) est un arbre tropical qui prospère dans le climat chaud et humide de Nosy Be. Il peut atteindre vingt mètres de hauteur à l’état sauvage, mais les cultivateurs le maintiennent généralement à une taille plus basse, autour de trois à cinq mètres, afin de faciliter la cueillette manuelle des fleurs.',
+        'La floraison s’étend sur une grande partie de l’année, avec un pic entre novembre et mars, lorsque la chaleur et l’humidité sont les plus intenses. Les fleurs passent du vert au jaune vif en mûrissant : c’est à ce stade précis qu’elles dégagent le parfum le plus concentré et sont récoltées.',
+        'Au-delà de l’ylang-ylang, Nosy Be abrite également des plantations de poivre, de café, de cacao et de vétiver. Cette diversité agricole contribue à l’économie locale et fait de l’île un territoire aromatique unique. Pour de nombreuses familles, la cueillette et la distillation constituent une activité saisonnière essentielle.',
+        'Le Groupe s’inscrit dans cette réalité locale. En travaillant avec les producteurs de Nosy Be, MFC participe au maintien d’une filière artisanale qui allie savoir-faire ancestral et exigences du marché international. Chaque flacon d’huile essentielle porte en lui une partie de l’histoire de l’île.',
       ],
     },
     en: {
@@ -682,6 +711,55 @@ export const news: NewsSeed[] = [
         'Different fractions may be collected during the distillation \u2014 Extra, First, Second and Third grades \u2014 each with different fragrance characteristics and uses depending on the distillation period and the buyer’s requirements.',
         'MFC does not manufacture finished perfume. Its core role is to source, control, package and commercialise natural ylang-ylang essential oil as a raw material. Beyond ylang-ylang, MFC also supplies vanilla, cloves and cocoa, intended for the food and flavouring industries.',
         'EAC, based in France, handles the international promotion and distribution of these products. Together, the Group’s two companies cover the entire chain: from harvest in Madagascar to delivery to the professional buyer in Europe.',
+        'Ylang-ylang (Cananga odorata) is a tropical tree that thrives in Nosy Be’s warm, humid climate. It can reach twenty metres in the wild, but growers typically keep it at a more manageable height of three to five metres so the flowers can be picked by hand.',
+        'Flowering extends over much of the year, peaking between November and March when heat and humidity are at their strongest. The flowers turn from green to bright yellow as they mature: it is at this precise stage that they release their most concentrated fragrance and are harvested.',
+        'Beyond ylang-ylang, Nosy Be is also home to plantations of pepper, coffee, cocoa and vetiver. This agricultural diversity supports the local economy and makes the island a unique aromatic territory. For many families, picking and distilling are an essential seasonal livelihood.',
+        'The Group is embedded in this local reality. By working with Nosy Be’s producers, MFC helps sustain an artisanal supply chain that combines ancestral know-how with the demands of the international market. Every bottle of essential oil carries a piece of the island’s story.',
+      ],
+    },
+  },
+
+  {
+    slug: 'parfumerie-matieres-premieres-madagascar',
+    cover: 'parfumerie-artisanale',
+    coverAlt: { fr: 'Flacons de parfum artisanal sur une étagère en bois', en: 'Artisan perfume bottles on a wooden shelf' },
+    daysAgo: 40,
+    inlineImages: [
+      { afterParagraph: 3, image: 'inline-parfumeur', alt: { fr: 'Parfumeur artisan prélevant une essence', en: 'Artisan perfumer sampling an essence' } },
+      { afterParagraph: 7, image: 'inline-flacons-parfum', alt: { fr: 'Flacons de matières premières aromatiques', en: 'Bottles of aromatic raw materials' } },
+    ],
+    fr: {
+      title: 'La parfumerie, débouché naturel des matières premières de Madagascar',
+      excerpt:
+        'L’ylang-ylang, la vanille et le vétiver de Madagascar figurent parmi les ingrédients les plus recherchés par l’industrie de la parfumerie. MFC fournit ces matières premières brutes, qu’EAC distribue en Europe.',
+      body: [
+        'Actualité fictive, présentée pour la démonstration.',
+        'Madagascar occupe une place à part dans le monde de la parfumerie. L’île produit certaines des matières premières les plus prisées des parfumeurs : l’ylang-ylang, la vanille Bourbon, le vétiver, le poivre noir et le girofle. Ces ingrédients naturels entrent dans la composition de nombreuses créations olfactives, des eaux de toilette aux parfums de niche.',
+        'L’huile essentielle d’ylang-ylang, produite à Nosy Be, est l’une des pièces maîtresses de la parfumerie florale. Sa fraîcheur, sa douceur et son caractère exotique en font un ingrédient incontournable. La fraction «\u00a0extra\u00a0», recueillie dès les premières heures de distillation, est la plus légère et la plus florale : c’est celle que recherchent les maisons de parfumerie haut de gamme.',
+        'Le travail du parfumeur consiste à assembler des dizaines, parfois des centaines d’ingrédients pour composer un accord harmonieux. Chaque matière première apporte une note particulière : l’ylang-ylang déploie des facettes florales et jasminées, la vanille ajoute de la rondeur et de la chaleur, le vétiver ancre la composition avec des notes boisées et terreuses.',
+        'MFC ne formule pas de parfum fini. Son rôle est en amont : s’approvisionner auprès des producteurs malgaches, contrôler la qualité de chaque lot par analyse chromatographique, conditionner l’huile essentielle dans des contenants adaptés et l’expédier vers l’Europe.',
+        'Chaque lot est accompagné de sa documentation technique : certificat d’origine, fiche de données de sécurité (FDS), chromatogramme en phase gazeuse et bulletin d’analyse. Ces documents permettent au parfumeur ou au laboratoire de connaître précisément le profil olfactif, la pureté et la composition chimique de ce qu’il va utiliser.',
+        'EAC, implantée en France, assure la distribution commerciale. Elle gère les échantillons, les cotations et la logistique pour les acheteurs professionnels — maisons de parfumerie, laboratoires cosmétiques, fabricants de bougies et de produits d’ambiance.',
+        'Au-delà de la parfumerie, ces matières premières alimentent d’autres filières. La vanille et le cacao intéressent les industries alimentaires. Les huiles essentielles de girofle et de ravintsara sont utilisées en aromathérapie et en cosmétique naturelle. Le poivre noir et le curcuma trouvent leur place aussi bien dans la gastronomie que dans les formulations bien-être.',
+        'Le marché mondial de la parfumerie connaît un intérêt croissant pour les ingrédients naturels et traçables. Les consommateurs veulent savoir d’où viennent les matières premières qu’ils portent sur leur peau. Cette exigence de transparence renforce la pertinence du modèle du Groupe : une chaîne courte, de la récolte à Madagascar à la livraison en Europe, avec une traçabilité complète à chaque étape.',
+        'En reliant les producteurs malgaches aux professionnels européens de la parfumerie, MFC et EAC contribuent à valoriser un patrimoine naturel unique. Chaque flacon d’huile essentielle d’ylang-ylang, chaque gousse de vanille, chaque épice raconte une histoire qui commence sur les terres de Madagascar.',
+      ],
+    },
+    en: {
+      title: 'Perfumery, the natural outlet for Madagascar’s raw materials',
+      excerpt:
+        'Ylang-ylang, vanilla and vetiver from Madagascar rank among the most sought-after ingredients in the perfumery industry. MFC supplies these raw materials, which EAC distributes across Europe.',
+      body: [
+        'Fictional news item, shown for the demonstration.',
+        'Madagascar holds a special place in the world of perfumery. The island produces some of the raw materials most prized by perfumers: ylang-ylang, Bourbon vanilla, vetiver, black pepper and cloves. These natural ingredients feature in a wide range of olfactory creations, from eau de toilette to niche fragrances.',
+        'Ylang-ylang essential oil, produced on Nosy Be, is one of the cornerstones of floral perfumery. Its freshness, sweetness and exotic character make it an indispensable ingredient. The \u201Cextra\u201D fraction, collected in the first hours of distillation, is the lightest and most floral: it is the one that high-end perfume houses seek out.',
+        'The perfumer’s craft involves blending dozens, sometimes hundreds of ingredients to compose a harmonious accord. Each raw material brings a particular note: ylang-ylang unfolds floral and jasmine-like facets, vanilla adds roundness and warmth, vetiver anchors the composition with woody, earthy notes.',
+        'MFC does not formulate finished perfume. Its role is upstream: sourcing from Malagasy producers, checking each lot’s quality through chromatographic analysis, packaging the essential oil in suitable containers and shipping it to Europe.',
+        'Every lot comes with its technical documentation: certificate of origin, safety data sheet (SDS), gas chromatogram and analysis bulletin. These documents let the perfumer or laboratory know exactly the olfactory profile, purity and chemical composition of what they are about to use.',
+        'EAC, based in France, handles commercial distribution. It manages samples, quotations and logistics for professional buyers — perfume houses, cosmetics laboratories, candle makers and home-fragrance manufacturers.',
+        'Beyond perfumery, these raw materials feed other industries. Vanilla and cocoa interest the food sector. Clove and ravintsara essential oils are used in aromatherapy and natural cosmetics. Black pepper and turmeric find their place in gastronomy as well as in wellness formulations.',
+        'The global perfumery market is seeing growing interest in natural, traceable ingredients. Consumers want to know where the raw materials they wear on their skin come from. This demand for transparency reinforces the relevance of the Group’s model: a short chain, from harvest in Madagascar to delivery in Europe, with complete traceability at every stage.',
+        'By connecting Malagasy producers with European perfumery professionals, MFC and EAC help to showcase a unique natural heritage. Every bottle of ylang-ylang essential oil, every vanilla pod, every spice tells a story that begins on the lands of Madagascar.',
       ],
     },
   },
@@ -693,19 +771,17 @@ export const siteSettings = {
   fr: {
     tagline: 'Relier Madagascar au monde',
     footerNote:
-      'GROUPE JAOVAZAHA est une marque commune. Madagascar Fragrances Company (Madagascar) et EURUSA AFRASIA CORPORATION (France) sont des sociétés juridiquement indépendantes.',
+      'GROUPE JAOVAZAHA est une identité commune réunissant MADAGASCAR FRAGRANCES COMPANY (MFC), à Madagascar, et EURUSA AFRASIA CORPORATION (EAC), en France, deux entreprises juridiquement indépendantes.',
     newsletterHeading: 'Recevez les actualités\ndu Groupe et de ses sociétés',
-    address: 'Antananarivo, Madagascar\nFrance',
+    address: 'Nosy Be, Madagascar • Choisy-le-Roi, France',
   },
   en: {
     tagline: 'Connecting Madagascar to the world',
     footerNote:
       'GROUPE JAOVAZAHA is a shared brand. Madagascar Fragrances Company (Madagascar) and EURUSA AFRASIA CORPORATION (France) are legally independent companies.',
     newsletterHeading: 'Get news from the Group\nand its companies',
-    address: 'Antananarivo, Madagascar\nFrance',
+    address: 'Nosy Be, Madagascar • Choisy-le-Roi, France',
   },
-  contactEmail: 'contact@demo.local',
-  contactPhone: '+33 1 00 00 00 00',
 }
 
 export const homePage = {
@@ -750,18 +826,17 @@ export const aboutPage = {
   fr: {
     title: 'À propos de GROUPE JAOVAZAHA',
     intro:
-      'Une identité commune pour des sociétés qui partagent une même exigence : faire connaître les produits naturels de Madagascar, dans le respect des producteurs et des clients.',
+      'Une identité commune au service de la valorisation des matières premières naturelles de Madagascar, dans le respect des producteurs, des partenaires et des clients.',
     body: [
-      'Texte de démonstration. La présentation définitive du Groupe sera fournie et validée par GROUPE JAOVAZAHA.',
-      'GROUPE JAOVAZAHA est né d’une conviction : la vanille, les huiles essentielles et les épices de Madagascar méritent une filière exigeante, de la plantation jusqu’au client.',
-      'Le Groupe n’est pas une société holding. C’est une marque commune, qui relie aujourd’hui deux sociétés juridiquement indépendantes : Madagascar Fragrances Company (MFC) à Madagascar, et EURUSA AFRASIA CORPORATION (EAC) en France. D’autres projets pourront la rejoindre.',
-      'Ce qui les rassemble : des valeurs partagées, une charte qualité commune et la même attention portée aux producteurs partenaires.',
+      'GROUPE JAOVAZAHA est né d’une conviction : les matières premières naturelles de Madagascar — notamment la vanille, les huiles essentielles, les épices et le cacao — méritent d’être sélectionnées, préparées, valorisées et commercialisées avec exigence, traçabilité et transparence.',
+      'GROUPE JAOVAZAHA n’est ni une société holding ni une entité juridique distincte. Il constitue une identité commune qui réunit aujourd’hui deux entreprises juridiquement indépendantes : MADAGASCAR FRAGRANCES COMPANY (MFC), établie à Madagascar, et EURUSA AFRASIA CORPORATION (EAC), établie en France. D’autres entreprises et projets pourront ultérieurement s’associer à cette identité, sous réserve d’une présentation claire de leur statut.',
+      'Ces entreprises partagent une même ambition : valoriser les produits naturels de Madagascar, construire des relations durables avec les producteurs et les partenaires, et répondre avec sérieux aux attentes des clients professionnels.',
     ],
     values: [
-      { title: 'Intégrité', text: 'Des engagements tenus, des informations exactes, des relations claires avec chacun.' },
-      { title: 'Qualité', text: 'Des contrôles à chaque étape, de la récolte à l’expédition.' },
-      { title: 'Partenariat', text: 'Des relations durables avec les producteurs, les prestataires et les clients.' },
-      { title: 'Durabilité', text: 'Des pratiques qui préservent les ressources et les savoir-faire de Madagascar.' },
+      { title: 'Intégrité', text: 'Des engagements clairs, des informations exactes et des relations transparentes avec nos producteurs, partenaires, prestataires et clients.' },
+      { title: 'Qualité', text: 'Une attention constante portée à la qualité, à la traçabilité et à la conformité des produits, de leur sélection à leur expédition.' },
+      { title: 'Partenariat', text: 'Construire des relations durables, équilibrées et respectueuses avec les producteurs, les prestataires, les partenaires et les clients.' },
+      { title: 'Durabilité', text: 'Favoriser progressivement des pratiques responsables qui contribuent à préserver les ressources naturelles et les savoir-faire de Madagascar.' },
     ],
   },
   en: {

@@ -211,7 +211,7 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
 
             <div className="site-footer__bar">
               <p>
-                © {new Date().getFullYear()} {siteName}. {t('allRightsReserved', locale)}
+                © {new Date().getFullYear()} {t('copyrightHolder', locale) || siteName}. {t('allRightsReserved', locale)}
               </p>
 
               <nav className="site-footer__legal" aria-label={t('legalNotice', locale)}>

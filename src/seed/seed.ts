@@ -18,7 +18,8 @@ import { getPayload } from 'payload'
 import config from '@payload-config'
 import sharp from 'sharp'
 
-import { richText } from './richText'
+import { richText, richTextMixed, makeInlineImage } from './richText'
+import type { BodyItem } from './richText'
 import { placeholderImage, avatarImage } from './placeholderImage'
 import * as content from './institutional'
 
@@ -166,8 +167,8 @@ const seed = async () => {
       data: {
         siteName: 'GROUPE JAOVAZAHA',
         ...content.siteSettings[locale],
-        contactEmail: content.siteSettings.contactEmail,
-        contactPhone: content.siteSettings.contactPhone,
+        contactEmail: '',
+        contactPhone: '',
         social: [],
       },
     })
@@ -1097,13 +1098,35 @@ const seed = async () => {
 
     const publishedAt = new Date(Date.now() - item.daysAgo * 24 * 60 * 60 * 1000).toISOString()
 
+    // Upload inline images and build mixed body arrays
+    const inlineIds = new Map<number, number>()
+    if (item.inlineImages) {
+      for (const img of item.inlineImages) {
+        payload.logger.info(`  inline image: "${img.image}" after paragraph ${img.afterParagraph}`)
+        const id = await seedImage(img.image, img.alt)
+        if (id) inlineIds.set(img.afterParagraph, id)
+        else payload.logger.warn(`  FAILED to upload inline image: ${img.image}`)
+      }
+    }
+
+    const buildBody = (paragraphs: string[]): BodyItem[] => {
+      if (!item.inlineImages || inlineIds.size === 0) return paragraphs
+      const result: BodyItem[] = []
+      for (let i = 0; i < paragraphs.length; i++) {
+        result.push(paragraphs[i])
+        const imgId = inlineIds.get(i)
+        if (imgId) result.push(makeInlineImage(imgId))
+      }
+      return result
+    }
+
     const created = await payload.create({
       collection: 'posts',
       locale: 'fr',
       data: {
         title: item.fr.title,
         excerpt: item.fr.excerpt,
-        content: richText(item.fr.body),
+        content: richTextMixed(buildBody(item.fr.body)),
         coverImage: coverId,
         authorName: content.NEWS_AUTHOR.name,
         authorAvatar: avatarId,
@@ -1119,7 +1142,7 @@ const seed = async () => {
       data: {
         title: item.en.title,
         excerpt: item.en.excerpt,
-        content: richText(item.en.body),
+        content: richTextMixed(buildBody(item.en.body)),
         _status: 'published',
       },
     })
