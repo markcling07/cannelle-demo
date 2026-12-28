@@ -158,8 +158,6 @@ const seed = async () => {
   }
 
   // --- site settings ------------------------------------------------------
-  // Placeholder contact details only — nothing here points at the client's
-  // real domain, addresses or telephone numbers.
   for (const locale of ['fr', 'en'] as const) {
     await payload.updateGlobal({
       slug: 'site-settings',
@@ -167,8 +165,8 @@ const seed = async () => {
       data: {
         siteName: 'GROUPE JAOVAZAHA',
         ...content.siteSettings[locale],
-        contactEmail: '',
-        contactPhone: '',
+        contactEmail: 'eurusa.afrasia.corporation@gmail.com',
+        contactPhone: '+33 7 83 74 69 83',
         social: [],
       },
     })
@@ -1017,7 +1015,7 @@ const seed = async () => {
       data: { role: member.role.en, bio: member.bio.en },
     })
   }
-  payload.logger.info(`team created: ${content.team.length} (founder is a placeholder)`)
+  payload.logger.info(`team created: ${content.team.length}`)
 
   // --- projects -----------------------------------------------------------
   for (const project of content.projects) {
