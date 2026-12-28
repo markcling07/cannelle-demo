@@ -482,7 +482,7 @@ export const news: NewsSeed[] = [
     en: {
       title: 'GROUPE JAOVAZAHA, a shared identity for MFC and EAC',
       excerpt:
-        'A shared brand now connects our activities in Madagascar and in France, without changing the legal independence of either company.',
+        'A common identity now connects our activities in Madagascar and in France, without changing the legal independence of either company.',
       body: [
         'Fictional news item, shown for the demonstration.',
         'GROUPE JAOVAZAHA brings Madagascar Fragrances Company (MFC), in Madagascar, and EURUSA AFRASIA CORPORATION (EAC), in France, together under one identity.',
@@ -789,10 +789,10 @@ export const homePage = {
     hero: {
       eyebrow: 'Madagascar · France',
       title: 'Relier Madagascar au monde',
-      text: 'GROUPE JAOVAZAHA réunit, sous une même marque, des sociétés indépendantes qui sélectionnent, préparent et distribuent la vanille, les huiles essentielles et les épices de Madagascar.',
+      text: 'GROUPE JAOVAZAHA r\u00e9unit, sous une m\u00eame identit\u00e9, des soci\u00e9t\u00e9s ind\u00e9pendantes qui s\u00e9lectionnent, pr\u00e9parent et distribuent la vanille, les huiles essentielles et les \u00e9pices de Madagascar.',
     },
     structure: {
-      title: 'Une marque commune, des sociétés indépendantes',
+      title: 'Une identit\u00e9 commune, des soci\u00e9t\u00e9s ind\u00e9pendantes',
       text: 'GROUPE JAOVAZAHA est l\u2019identité commune qui relie nos activités à Madagascar et en France. Chaque société conserve sa propre existence juridique, ses responsables et ses engagements.',
       note: 'GROUPE JAOVAZAHA est une identit\u00e9 commune et non une soci\u00e9t\u00e9 ni une holding. MADAGASCAR FRAGRANCES COMPANY (MFC), immatricul\u00e9e \u00e0 Madagascar, et EURUSA AFRASIA CORPORATION (EAC), \u00e9tablie en France, sont deux entreprises juridiquement ind\u00e9pendantes. Les devis, contrats et factures sont toujours \u00e9mis par l\u2019entreprise concern\u00e9e.',
     },
@@ -805,12 +805,12 @@ export const homePage = {
     hero: {
       eyebrow: 'Madagascar · France',
       title: 'Connecting Madagascar to the world',
-      text: 'GROUPE JAOVAZAHA brings together, under one brand, independent companies that select, prepare and distribute vanilla, essential oils and spices from Madagascar.',
+      text: 'GROUPE JAOVAZAHA brings together, under a common identity, independent companies that select, prepare and distribute vanilla, essential oils and spices from Madagascar.',
     },
     structure: {
-      title: 'One shared brand, independent companies',
+      title: 'A common identity, independent companies',
       text: 'GROUPE JAOVAZAHA is the shared identity that connects our activities in Madagascar and in France. Each company keeps its own legal existence, management and commitments.',
-      note: 'GROUPE JAOVAZAHA is a shared brand, not a holding company. Madagascar Fragrances Company (MFC), registered in Madagascar, and EURUSA AFRASIA CORPORATION (EAC), registered in France, are legally independent businesses. Quotations, contracts and invoices are always issued by the company concerned.',
+      note: 'GROUPE JAOVAZAHA is a common identity, not a company or a holding. Madagascar Fragrances Company (MFC), registered in Madagascar, and EURUSA AFRASIA CORPORATION (EAC), registered in France, are legally independent businesses. Quotations, contracts and invoices are always issued by the company concerned.',
     },
     closing: {
       title: 'A project or a quotation request?',
@@ -846,7 +846,7 @@ export const aboutPage = {
     body: [
       'Sample text. The final presentation of the Group will be supplied and approved by GROUPE JAOVAZAHA.',
       'GROUPE JAOVAZAHA grew from one conviction: Madagascar\u2019s vanilla, essential oils and spices deserve a demanding supply chain, from the plantation to the customer.',
-      'The Group is not a holding company. It is a shared brand that today connects two legally independent companies: Madagascar Fragrances Company (MFC) in Madagascar, and EURUSA AFRASIA CORPORATION (EAC) in France. Further projects may join it.',
+      'The Group is not a company or a holding. It is a common identity that today connects two legally independent companies: Madagascar Fragrances Company (MFC) in Madagascar, and EURUSA AFRASIA CORPORATION (EAC) in France. Further projects may join it.',
       'What brings them together: shared values, a common quality charter and the same care for partner growers.',
     ],
     values: [
@@ -867,7 +867,7 @@ export const legalPages = {
         'Éditeur du site : à compléter (société éditrice, forme juridique, capital, numéro d\u2019immatriculation, adresse du siège).',
         'Directeur de la publication : à compléter.',
         'Hébergeur : Vercel Inc. — coordonnées complètes à reporter depuis la page légale de l\u2019hébergeur.',
-        'GROUPE JAOVAZAHA est une marque commune. Madagascar Fragrances Company (MFC) et EURUSA AFRASIA CORPORATION (EAC) sont des sociétés juridiquement indépendantes ; leurs informations légales figurent sur leurs pages respectives.',
+        'GROUPE JAOVAZAHA est une identit\u00e9 commune et non une soci\u00e9t\u00e9 ni une holding. Madagascar Fragrances Company (MFC) et EURUSA AFRASIA CORPORATION (EAC) sont des soci\u00e9t\u00e9s juridiquement ind\u00e9pendantes ; leurs informations l\u00e9gales figurent sur leurs pages respectives.',
         'Propriété intellectuelle : les textes, logos et photographies de ce site ne peuvent être reproduits sans autorisation.',
       ],
     },
@@ -892,7 +892,7 @@ export const legalPages = {
         'Publisher: to be provided (publishing company, legal form, share capital, registration number, registered office).',
         'Publication director: to be provided.',
         'Host: Vercel Inc. — full details to be copied from the host\u2019s legal page.',
-        'GROUPE JAOVAZAHA is a shared brand. Madagascar Fragrances Company (MFC) and EURUSA AFRASIA CORPORATION (EAC) are legally independent companies; their legal details are on their own pages.',
+        'GROUPE JAOVAZAHA is a common identity, not a company or a holding. Madagascar Fragrances Company (MFC) and EURUSA AFRASIA CORPORATION (EAC) are legally independent companies; their legal details are on their own pages.',
         'Intellectual property: the texts, logos and photographs on this site may not be reproduced without permission.',
       ],
     },

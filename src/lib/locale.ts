@@ -57,7 +57,7 @@ const STRINGS = {
 
   // --- home -----------------------------------------------------------------
   ourStructure: { fr: 'Notre organisation', en: 'How we are organised' },
-  umbrellaBrand: { fr: 'Marque commune', en: 'Umbrella brand' },
+  umbrellaBrand: { fr: 'Identit\u00e9 commune', en: 'Common identity' },
   independentCompany: { fr: 'Société indépendante', en: 'Independent company' },
   futureProjects: { fr: 'Projets futurs', en: 'Future projects' },
   futureProjectsText: {
