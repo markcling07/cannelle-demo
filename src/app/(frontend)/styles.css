@@ -604,14 +604,14 @@ h3 {
 }
 
 .hero__title {
-  max-width: 16ch;
+  max-width: 28ch;
   margin-bottom: 20px;
   font-size: clamp(2.75rem, 8vw, 5.25rem);
   color: #fff;
 }
 
 .hero__text {
-  max-width: 54ch;
+  max-width: 64ch;
   margin: 0 0 32px;
   font-size: 1.125rem;
   color: rgb(255 255 255 / 90%);
